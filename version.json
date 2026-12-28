@@ -1,6 +1,6 @@
 {
-    "latest":  "1.8.3",
-    "download_url":  "https://github.com/andywayde06/snippets-update-feed/releases/download/v1.8.3/Snippets-1.8.3-Setup.exe",
-    "release_notes":  "Triggers with capital letters now expand reliably. Before, they could do nothing when Shift was the last key you let go\n\nSwitching Caps Lock on partway through a trigger no longer makes Snippets forget the part you had already typed",
-    "sha256":  "59f848c45aeacff62e98c4409c90e8fe071ce8ba251c54f8c356a654ff163034"
+    "latest":  "1.8.4",
+    "download_url":  "https://github.com/andywayde06/snippets-update-feed/releases/download/v1.8.4/Snippets-1.8.4-Setup.exe",
+    "release_notes":  "Snippets search engine performance optimized\n\nMinor bug fixes and optimizations",
+    "sha256":  "1536794b174c766e5ae5c9a4fada80c41883a589d8eb694dedd10f2b891151bd"
 }
