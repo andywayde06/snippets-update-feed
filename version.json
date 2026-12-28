@@ -1,6 +1,6 @@
 {
-    "latest":  "1.8.5",
-    "download_url":  "https://github.com/andywayde06/snippets-update-feed/releases/download/v1.8.5/Snippets-1.8.5-Setup.exe",
-    "release_notes":  "The mouse cursor no longer lags for about a second after a snippet expands: Snippets no longer monitors the mouse globally, so moving the mouse stays just as fast as usual even while a snippet is being typed\n\nA mouse click still cancels an expansion. Before any typing starts it stops quietly; once typing is underway it stops and asks you to review the partially inserted text",
-    "sha256":  "5ce88eaa6c7e55f5a650a86622fba79ef5f90abb2b009025470ced4022343d02"
+    "latest":  "1.8.6",
+    "download_url":  "https://github.com/andywayde06/snippets-update-feed/releases/download/v1.8.6/Snippets-1.8.6-Setup.exe",
+    "release_notes":  "Snippets can now be enabled or disabled in bulk: select several rows with Ctrl or Shift and use the new Enable and Disable buttons, or right-click a snippet for Enable selected, Disable selected, Enable all and Disable all\n\nAfter re-activating Pro, one click on Enable all brings back every snippet the Free downgrade switched off — no more ticking checkboxes one by one\n\nOn Free, a bulk action checks the 10-active-snippet limit before changing anything: either the whole selection is saved or nothing is, and a clear message explains the limit",
+    "sha256":  "b656c5adab07a7b6d44a3c67ac23d5a858e83b14c1424f5da330b479a909f345"
 }
