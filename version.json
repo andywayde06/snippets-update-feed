@@ -1,6 +1,6 @@
 {
-    "latest":  "1.8.6",
-    "download_url":  "https://github.com/andywayde06/snippets-update-feed/releases/download/v1.8.6/Snippets-1.8.6-Setup.exe",
-    "release_notes":  "Snippets can now be enabled or disabled in bulk: select several rows with Ctrl or Shift and use the new Enable and Disable buttons, or right-click a snippet for Enable selected, Disable selected, Enable all and Disable all\n\nAfter re-activating Pro, one click on Enable all brings back every snippet the Free downgrade switched off — no more ticking checkboxes one by one\n\nOn Free, a bulk action checks the 10-active-snippet limit before changing anything: either the whole selection is saved or nothing is, and a clear message explains the limit",
-    "sha256":  "b656c5adab07a7b6d44a3c67ac23d5a858e83b14c1424f5da330b479a909f345"
+    "latest":  "1.8.7",
+    "download_url":  "https://github.com/andywayde06/snippets-update-feed/releases/download/v1.8.7/Snippets-1.8.7-Setup.exe",
+    "release_notes":  "Snippets now notices when Windows silently removes its keyboard hook (for example after a slow callback) and re-installs it automatically, with a one-time status-bar notice — triggers no longer stay dead until restart\n\nNew “Restart input engine” in the tray and Snippets menus rebuilds the keyboard hook on demand without restarting the app; snippets, enabled state and settings are untouched\n\nThe tray tooltip now reports how many expansions were cancelled since launch (focus changes, held mouse buttons, timeouts), so “it didn’t fire” becomes measurable",
+    "sha256":  "0cb0df8292bae97ac293f699552e021c0d1767f5a9e8b697f9e6d1cdaa4ca6a9"
 }
