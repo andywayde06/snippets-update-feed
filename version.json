@@ -1,6 +1,6 @@
 {
-    "latest":  "1.8.4",
-    "download_url":  "https://github.com/andywayde06/snippets-update-feed/releases/download/v1.8.4/Snippets-1.8.4-Setup.exe",
-    "release_notes":  "Snippets search engine performance optimized\n\nMinor bug fixes and optimizations",
-    "sha256":  "1536794b174c766e5ae5c9a4fada80c41883a589d8eb694dedd10f2b891151bd"
+    "latest":  "1.8.5",
+    "download_url":  "https://github.com/andywayde06/snippets-update-feed/releases/download/v1.8.5/Snippets-1.8.5-Setup.exe",
+    "release_notes":  "The mouse cursor no longer lags for about a second after a snippet expands: Snippets no longer monitors the mouse globally, so moving the mouse stays just as fast as usual even while a snippet is being typed\n\nA mouse click still cancels an expansion. Before any typing starts it stops quietly; once typing is underway it stops and asks you to review the partially inserted text",
+    "sha256":  "5ce88eaa6c7e55f5a650a86622fba79ef5f90abb2b009025470ced4022343d02"
 }
